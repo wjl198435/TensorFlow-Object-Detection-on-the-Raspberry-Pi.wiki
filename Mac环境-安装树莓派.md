@@ -36,3 +36,10 @@
 1.      6.3  重命名 mv dl\?id\=58 PgyVPN mv PgyVPN  PgyVPN-1.0.0-arm.deb
 1.      6.4. 安装 sudo dpkg -i PgyVPN-1.0.0-arm.deb
 1.      6.5  启动蒲公英sudo pgyvpn 输入用户名xxxx 密码 xxxx 
+
+
+7. 修改分区：
+  7.1 sudo nano /etc/dphys-swapfile 
+       添加 CONF_SWAPSIZE=1024
+  7.2 sudo /etc/init.d/dphys-swapfile stop
+  7.3 sudo /etc/init.d/dphys-swapfile start
