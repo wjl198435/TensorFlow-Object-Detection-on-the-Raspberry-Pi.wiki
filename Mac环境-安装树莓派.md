@@ -43,3 +43,6 @@
 1.        添加 CONF_SWAPSIZE=1024
 1.    7.2 sudo /etc/init.d/dphys-swapfile stop
 1.    7.3 sudo /etc/init.d/dphys-swapfile start
+
+8.安装python3 环境
+      sudo apt install python3-dev python3-pip 
