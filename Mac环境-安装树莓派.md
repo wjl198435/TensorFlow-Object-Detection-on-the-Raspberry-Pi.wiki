@@ -46,3 +46,5 @@
 
 8.安装python3 环境
       sudo apt install python3-dev python3-pip 
+9.pip3 升级
+      pip3 install --upgrade pip
